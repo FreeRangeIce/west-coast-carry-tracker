@@ -705,8 +705,8 @@
         "court": "U.S. District Court, D. Or. (Eugene)",
         "docket": "No. 6:26-cv-01883",
         "challenges": "Oregon's county-residency rule for CHLs (ORS 166.291(1)(c)) and contiguous-state waiver limit (ORS 166.291(8)); Oregon's non-recognition of out-of-state permits; ORS 166.173 local authority to ban loaded open carry; and Salem Code § 95.095 loaded-firearm ban for people without a CHL — alleged to create a total public-carry ban for most nonresidents (e.g., Arizona residents).",
-        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 12 the court extended the City of Salem's deadline to respond to Dec 4, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). The motion says Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but not (1)(c). Discovery ends Jan 11, 2027. No merits ruling.",
-        "statusDate": "2026-11-20",
+        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 12 the court extended the City of Salem's deadline to respond to Dec 4, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). On Nov 23, 2026, the case was reassigned to District Judge Mustafa T. Kasubhai. In a Nov 24 response, Sheriff Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but is not persuaded that ORS 166.291(1)(c) is. The court entered a case management order on Nov 25. Discovery ends Jan 11, 2027. No merits ruling.",
+        "statusDate": "2026-11-25",
         "outcome": "pending",
         "impact": "If successful, would directly affect travelers from AZ (and other non-contiguous states) who cannot get an Oregon CHL and whose home permits Oregon does not honor. Also challenges Salem (and by implication similar city) loaded-carry bans that close the open-carry alternative. Pending only — current Oregon rules remain in effect.",
         "stateIds": [
@@ -718,7 +718,7 @@
           "https://www.pacermonitor.com/public/case/66747861/Ladd_et_al_v_Hunter_et_al"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-30"
       },
       {
         "id": "duncan-v-bonta",
@@ -742,12 +742,12 @@
       },
       {
         "id": "viramontes-grant",
-        "name": "Viramontes v. Cook County (consolidated with Grant v. Higgins)",
+        "name": "Khaya v. Cook County (formerly Viramontes v. Cook County; consolidated with Grant v. Higgins)",
         "court": "U.S. Supreme Court",
         "docket": "Nos. 25-238 and 25-566",
         "challenges": "Bans on AR-15-style 'assault weapons' (Cook County, IL, and Connecticut).",
-        "status": "Cert granted June 30, 2026. Argument set for Dec 2, 2026. On Nov 9, 2026, the Court granted the Solicitor General's motion to take part in the argument as amicus curiae and for divided argument. Respondents' briefs (Cook County; Connecticut) were filed Oct 21, 2026. On Oct 29, 2026, a motion was filed to dismiss petitioner Cutberto Viramontes under Supreme Court Rule 46.2. On Nov 5, 2026, Cook County filed a suggestion of mootness asking the Court to dismiss No. 25-238 if Viramontes withdraws; it says the Court could still decide the question in Grant v. Higgins (No. 25-566). Petitioners responded Nov 11 and Cook County replied Nov 13, 2026. Petitioners' reply brief on the merits in both cases was submitted Nov 20, 2026. No ruling on the Rule 46.2 motion or the suggestion of mootness yet.",
-        "statusDate": "2026-11-20",
+        "status": "Cert granted June 30, 2026. Argument set for Dec 2, 2026. On Nov 9, 2026, the Court granted the Solicitor General's motion to take part in the argument as amicus curiae and for divided argument. Respondents' briefs (Cook County; Connecticut) were filed Oct 21, 2026. On Oct 29, 2026, a motion was filed to dismiss petitioner Cutberto Viramontes under Supreme Court Rule 46.2. On Nov 5, 2026, Cook County filed a suggestion of mootness asking the Court to dismiss No. 25-238 if Viramontes withdraws; it says the Court could still decide the question in Grant v. Higgins (No. 25-566). Petitioners responded Nov 11 and Cook County replied Nov 13, 2026. Petitioners' reply brief on the merits in both cases was submitted Nov 20, 2026. On Nov 23, 2026, the Court dismissed No. 25-238 only as to petitioner Cutberto Viramontes under Rule 46.2; the case continues for the remaining petitioners, and the Court's docket now captions it Christopher Khaya, et al. v. Cook County, Illinois, et al. On Nov 24, 2026, the Court deferred Cook County's request to dismiss the case as moot until oral argument. Argument remains set for Dec 2, 2026.",
+        "statusDate": "2026-11-24",
         "outcome": "granted",
         "impact": "The first Supreme Court merits ruling on assault-weapon bans. It would directly affect California's ban (PC 30600 et seq.), Washington's sales ban (RCW 9.41.390) and related challenges such as Miller v. Bonta and Hartford v. Brown. A decision is likely by mid-2027.",
         "stateIds": [
@@ -760,7 +760,7 @@
           "https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-30"
       },
       {
         "id": "gators-v-washington",
@@ -1257,6 +1257,7 @@
         "San Jose",
         "Ladd",
         "Viramontes",
+        "Khaya",
         "Grant",
         "Gator's",
         "May",
