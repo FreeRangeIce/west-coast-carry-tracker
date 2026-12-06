@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-11-21",
+  "lastReviewed": "2026-12-05",
   "schemaVersion": 2,
   "disclaimer": "NOT LEGAL ADVICE. This tracker summarizes publicly available high-level information about firearm and concealed-carry rules in California, Oregon, Nevada, Washington, and Arizona for personal reference only. Laws change, court orders enjoin or restore rules, and local rules apply. Always verify with official statutes, attorney general / DPS / licensing-agency guidance, and a licensed attorney before carrying or traveling.",
   "monitoringNote": "Curated data for CA, OR, NV, WA and AZ, the reciprocity matrix, tracked court cases and county notes is updated by hand when changes are verified against official sources. Updates are not automatic or daily. Check the Last reviewed date and verify before relying on anything here. This is not live web search.",
@@ -16,14 +16,14 @@
     }
   },
   "lastCheckedBySection": {
-    "states": "2026-11-21",
-    "reciprocityMatrix": "2026-11-21",
-    "litigation": "2026-11-21",
-    "countyNotes": "2026-11-21",
-    "compare": "2026-11-21",
-    "topics": "2026-11-21",
-    "qa": "2026-11-21",
-    "updates": "2026-11-21"
+    "states": "2026-12-05",
+    "reciprocityMatrix": "2026-12-05",
+    "litigation": "2026-12-05",
+    "countyNotes": "2026-12-05",
+    "compare": "2026-12-05",
+    "topics": "2026-12-05",
+    "qa": "2026-12-05",
+    "updates": "2026-12-05"
   },
   "states": [
     {
@@ -47,7 +47,7 @@
       ],
       "travelerTip": "Out-of-state permits are not valid for concealed carry in CA. Unloaded, secured interstate transport may have federal safe-passage protections — verify FOPA and CA rules. Bringing in or possessing magazines over 10 rounds is illegal in California (PC 32310), including for visitors.",
       "possessionNotes": "California has extensive magazine, assault-weapon, roster and ammunition rules beyond CCW. OAG Information Bulletin 2026-DLE-16 (Sept 18, 2026) reminds dealers and LE that silencers, short-barreled rifles/shotguns, and firearms not immediately recognizable as firearms remain illegal under California Penal Code even after a limited ND Texas ruling on the federal NFA (Silencer Shop Foundation v. ATF). This tracker summarizes possession rules at a high level only; check the linked statutes and the Litigation tab for current court status.",
-      "lastReviewed": "2026-11-21",
+      "lastReviewed": "2026-12-05",
       "sources": [
         {
           "title": "CA DOJ CCW License FAQs",
@@ -132,7 +132,7 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26150"
         }
       ],
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "or",
@@ -154,9 +154,9 @@
         "Local loaded-carry restrictions for people without a CHL (e.g., some cities) — check locally"
       ],
       "travelerTip": "Out-of-state permits are not recognized in Oregon. Without an Oregon CHL, you may not carry a handgun concealed on your person or keep one concealed and readily accessible in a vehicle (anywhere in the passenger compartment; ORS 166.250(1)(b), (4)). Some cities also ban loaded carry in public for people without a CHL (ORS 166.173). Check the rules for storing a handgun in a vehicle before you drive in.",
-      "measure114Note": "Measure 114 (permit-to-purchase / related rules) remains in litigation and is not currently in effect. Oregon HB 4145 (2026 Laws, ch. 120; signed Apr 7, 2026) delayed the Measure 114 operative date to January 1, 2028, and stated legislative intent not to moot the pending Oregon Supreme Court case (Arnold v. Kotek). Track separately from CHL — do not conflate with CHL.",
+      "measure114Note": "On Dec 3, 2026, the Oregon Supreme Court (Arnold v. Kotek, 376 Or 1) upheld most of Measure 114 but struck the permit's safety-course and in-person proficiency-test requirements and narrowed the magazine ban to magazines presently capable of holding more than 10 rounds. The case returns to the circuit court for further proceedings. HB 4145 (2026 Laws, ch. 120) sets Jan 1, 2028 as the date the permit-to-purchase and magazine provisions apply. Track separately from CHL — do not conflate with CHL.",
       "possessionNotes": "High-level only: CHL framework is separate from Measure 114 permit-to-purchase litigation. Verify both tracks independently.",
-      "lastReviewed": "2026-11-21",
+      "lastReviewed": "2026-12-05",
       "sources": [
         {
           "title": "ORS Chapter 166 (official, 2025 edition) — 166.291, 166.292, 166.370, 166.377",
@@ -183,8 +183,8 @@
       "fees": "Set by statute (ORS 166.291(5), 2025 edition): $100 to the sheriff for an initial license, $75 for renewal, $15 for a duplicate, plus $15 to Oregon State Police for the fingerprint check. Scheduling, wait times and processing vary by county.",
       "training": "Show handgun competence with any one of: an approved hunter-education course with handgun safety, an NRA course with handgun safety, a public course from law enforcement, a community college or an institution, or other listed options (ORS 166.291(1)(f)).",
       "processingTime": "The sheriff must issue the license (if approved) within 45 days of application (ORS 166.292). Appointment wait times before you can apply vary a lot by county.",
-      "magazineAwRules": "No state magazine limit or assault-weapon ban is in effect. Measure 114's ban on magazines over 10 rounds is not in effect while Arnold v. Kotek is pending at the Oregon Supreme Court. HB 4145 (2026 Laws ch. 120) moved the start date for the permit-to-purchase and magazine provisions to January 1, 2028. They take effect then only if the courts don't strike or block them. M114 also requires a completed background check before any transfer.",
-      "purchaseRules": "No permit to purchase is in effect today. Measure 114's permit to purchase would start no earlier than Jan 1, 2028 (HB 4145), if upheld. Dealer sales and most private transfers go through an Oregon State Police background check.",
+      "magazineAwRules": "No state magazine limit or assault-weapon ban is in effect today. Measure 114's ban on magazines presently capable of holding more than 10 rounds was upheld by the Oregon Supreme Court on Dec 3, 2026 (Arnold v. Kotek). HB 4145 (2026 Laws ch. 120) sets January 1, 2028 as the date it applies. Once in effect, M114 also requires a completed background check before any transfer.",
+      "purchaseRules": "No permit to purchase is in effect today. HB 4145 sets Jan 1, 2028 as the date Measure 114's permit to purchase applies to transfers, without the safety course and in-person test the Oregon Supreme Court struck Dec 3, 2026. Dealer sales and most private transfers go through an Oregon State Police background check.",
       "recentLegislation": [
         {
           "date": "2026-04-07",
@@ -194,7 +194,7 @@
           "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0120.pdf"
         }
       ],
-      "lastChecked": "2026-11-21",
+      "lastChecked": "2026-12-05",
       "reciprocityOutNote": "Among the five states here, only Arizona honors an Oregon CHL (21+). CA, NV and WA do not."
     },
     {
@@ -248,7 +248,7 @@
       ],
       "travelerTip": "If your home-state permit is on the NV DPS recognition list, concealed carry may be allowed under that recognition — verify the current PDF list. California, Oregon and Washington permits are not recognized; Arizona permits are.",
       "possessionNotes": "High-level only: Concealed carry without a Nevada or recognized permit is a serious crime. Open carry rules differ — do not conflate.",
-      "lastReviewed": "2026-11-21",
+      "lastReviewed": "2026-12-05",
       "sources": [
         {
           "title": "NV DPS 2026 CCW Recognition List (effective July 1, 2026)",
@@ -280,7 +280,7 @@
       "purchaseRules": "No permit to purchase or waiting period found in NRS Chapter 202. Nevada requires background checks on most private-party transfers (NRS 202.2547) in addition to federal dealer checks — verify current text.",
       "recentLegislation": [],
       "recentLegislationNote": "No 2025–2026 Nevada carry-law changes were verified for this update. The 2026 DPS recognition list took effect July 1, 2026. Nevada's legislature meets in odd years; watch the 2027 session.",
-      "lastChecked": "2026-11-21",
+      "lastChecked": "2026-12-05",
       "recognizedStatesSource": "Nevada DPS RCCD recognition list",
       "reciprocityOutNote": "Among the five states here, only Arizona honors a Nevada CFP (AZ honors all valid permits). CA, OR and WA do not.",
       "nonResidentNote": "Nonresidents may apply to the sheriff of any Nevada county (NRS 202.3657)."
@@ -350,8 +350,8 @@
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.390"
         }
       ],
-      "lastReviewed": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastReviewed": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "sources": [
         {
           "title": "RCW 9.41.070 Concealed pistol license",
@@ -474,8 +474,8 @@
           "uncertain": false
         }
       ],
-      "lastReviewed": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastReviewed": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "sources": [
         {
           "title": "ARS 13-3112 Concealed weapons permit; reciprocity",
@@ -517,7 +517,7 @@
     }
   ],
   "reciprocityMatrix": {
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-12-05",
     "description": "Row = the state you are carrying IN. Column = the state that issued your permit. \"Yes\" means the row state honors a valid permit from that state for concealed carry (conditions apply; Arizona requires the holder to be 21+, legally present and not a prohibited possessor). Arizona also allows permitless concealed carry for anyone 21+ who may legally possess a firearm.",
     "states": [
       "ca",
@@ -602,7 +602,7 @@
     ]
   },
   "litigation": {
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-12-05",
     "note": "Status summarized from court dockets, official court pages, and party or agency filings. Cases move fast — always check the linked source. 'Partly uncertain' means part of the status could not be confirmed from an official source.",
     "cases": [
       {
@@ -618,7 +618,7 @@
         "stateIds": [],
         "sourceUrl": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/22/21-16756.pdf",
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "wolford-v-lopez",
@@ -635,7 +635,7 @@
         ],
         "sourceUrl": "https://www.supremecourt.gov/opinions/25pdf/24-1046_nmio.pdf",
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "may-carralero-v-bonta",
@@ -656,7 +656,7 @@
           "https://www.courtlistener.com/docket/67788828/in-re-senate-bill-2-litigation/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "us-v-san-jose",
@@ -678,7 +678,7 @@
           "https://www.courtlistener.com/docket/74798613/united-states-v-san-jose/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "us-v-glendale",
@@ -697,7 +697,7 @@
           "https://www.courtlistener.com/docket/75091830/united-states-v-city-of-glendale-california/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "ladd-v-hunter",
@@ -705,8 +705,8 @@
         "court": "U.S. District Court, D. Or. (Eugene)",
         "docket": "No. 6:26-cv-01883",
         "challenges": "Oregon's county-residency rule for CHLs (ORS 166.291(1)(c)) and contiguous-state waiver limit (ORS 166.291(8)); Oregon's non-recognition of out-of-state permits; ORS 166.173 local authority to ban loaded open carry; and Salem Code § 95.095 loaded-firearm ban for people without a CHL — alleged to create a total public-carry ban for most nonresidents (e.g., Arizona residents).",
-        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 12 the court extended the City of Salem's deadline to respond to Dec 4, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). On Nov 23, 2026, the case was reassigned to District Judge Mustafa T. Kasubhai. In a Nov 24 response, Sheriff Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but is not persuaded that ORS 166.291(1)(c) is. The court entered a case management order on Nov 25. Discovery ends Jan 11, 2027. No merits ruling.",
-        "statusDate": "2026-11-25",
+        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 12 the court extended the City of Salem's deadline to respond to Dec 4, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). On Nov 23, 2026, the case was reassigned to District Judge Mustafa T. Kasubhai. In a Nov 24 response, Sheriff Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but is not persuaded that ORS 166.291(1)(c) is. The court entered a case management order on Nov 25. Plaintiffs filed a reply supporting their partial summary judgment motion Nov 30, and the City of Salem answered the complaint Dec 4, 2026. The initial Sept 11 order set discovery to close Jan 11, 2027, but the Nov 25 order requires a joint Rule 26(f) report within 21 days after all defendants answer, after which the court will set the schedule. No merits ruling.",
+        "statusDate": "2026-12-04",
         "outcome": "pending",
         "impact": "If successful, would directly affect travelers from AZ (and other non-contiguous states) who cannot get an Oregon CHL and whose home permits Oregon does not honor. Also challenges Salem (and by implication similar city) loaded-carry bans that close the open-carry alternative. Pending only — current Oregon rules remain in effect.",
         "stateIds": [
@@ -718,7 +718,7 @@
           "https://www.pacermonitor.com/public/case/66747861/Ladd_et_al_v_Hunter_et_al"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-30"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "duncan-v-bonta",
@@ -738,7 +738,7 @@
         "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-198.html",
         "uncertain": true,
         "uncertainNote": "Whether the Court is formally holding the petition for Viramontes/Grant is inferred from the docket, not stated in an order.",
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "viramontes-grant",
@@ -746,8 +746,8 @@
         "court": "U.S. Supreme Court",
         "docket": "Nos. 25-238 and 25-566",
         "challenges": "Bans on AR-15-style 'assault weapons' (Cook County, IL, and Connecticut).",
-        "status": "Cert granted June 30, 2026. Argument set for Dec 2, 2026. On Nov 9, 2026, the Court granted the Solicitor General's motion to take part in the argument as amicus curiae and for divided argument. Respondents' briefs (Cook County; Connecticut) were filed Oct 21, 2026. On Oct 29, 2026, a motion was filed to dismiss petitioner Cutberto Viramontes under Supreme Court Rule 46.2. On Nov 5, 2026, Cook County filed a suggestion of mootness asking the Court to dismiss No. 25-238 if Viramontes withdraws; it says the Court could still decide the question in Grant v. Higgins (No. 25-566). Petitioners responded Nov 11 and Cook County replied Nov 13, 2026. Petitioners' reply brief on the merits in both cases was submitted Nov 20, 2026. On Nov 23, 2026, the Court dismissed No. 25-238 only as to petitioner Cutberto Viramontes under Rule 46.2; the case continues for the remaining petitioners, and the Court's docket now captions it Christopher Khaya, et al. v. Cook County, Illinois, et al. On Nov 24, 2026, the Court deferred Cook County's request to dismiss the case as moot until oral argument. Argument remains set for Dec 2, 2026.",
-        "statusDate": "2026-11-24",
+        "status": "Cert granted June 30, 2026. On Nov 9, 2026, the Court granted the Solicitor General's motion to take part in the argument as amicus curiae and for divided argument. Respondents' briefs (Cook County; Connecticut) were filed Oct 21, 2026. On Oct 29, 2026, a motion was filed to dismiss petitioner Cutberto Viramontes under Supreme Court Rule 46.2. On Nov 5, 2026, Cook County filed a suggestion of mootness asking the Court to dismiss No. 25-238 if Viramontes withdraws; it says the Court could still decide the question in Grant v. Higgins (No. 25-566). Petitioners responded Nov 11 and Cook County replied Nov 13, 2026. Petitioners' reply brief on the merits in both cases was submitted Nov 20, 2026. On Nov 23, 2026, the Court dismissed No. 25-238 only as to petitioner Cutberto Viramontes under Rule 46.2; the case continues for the remaining petitioners, and the Court's docket now captions it Christopher Khaya, et al. v. Cook County, Illinois, et al. On Nov 24, 2026, the Court deferred Cook County's request to dismiss the case as moot until oral argument. Both cases were argued Dec 2, 2026, with the Solicitor General arguing for the United States as amicus curiae. No ruling yet on the mootness request or the merits.",
+        "statusDate": "2026-12-02",
         "outcome": "granted",
         "impact": "The first Supreme Court merits ruling on assault-weapon bans. It would directly affect California's ban (PC 30600 et seq.), Washington's sales ban (RCW 9.41.390) and related challenges such as Miller v. Bonta and Hartford v. Brown. A decision is likely by mid-2027.",
         "stateIds": [
@@ -760,7 +760,7 @@
           "https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-30"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "gators-v-washington",
@@ -778,7 +778,7 @@
         "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-153.html",
         "uncertain": true,
         "uncertainNote": "Whether the petition is formally being held is not stated in an order.",
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "rhode-v-bonta",
@@ -786,7 +786,7 @@
         "court": "9th Circuit (en banc)",
         "docket": "No. 24-542",
         "challenges": "California's point-of-sale background checks for ammunition purchases (Prop 63 / SB 1235).",
-        "status": "A panel struck down the checks July 24, 2025. Rehearing en banc was granted Dec 1, 2025, vacating that ruling. Argued en banc Mar 25, 2026. No decision posted on the 9th Circuit's en banc page as of Nov 21, 2026. Ammo checks remain in effect.",
+        "status": "A panel struck down the checks July 24, 2025. Rehearing en banc was granted Dec 1, 2025, vacating that ruling. Argued en banc Mar 25, 2026. No decision posted on the 9th Circuit's en banc page as of Dec 5, 2026. Ammo checks remain in effect.",
         "statusDate": "2026-03-25",
         "outcome": "pending",
         "impact": "A ruling for the challengers would end California's ammunition background-check requirement. A ruling for the state keeps it.",
@@ -798,7 +798,7 @@
           "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/01/24-542.pdf"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "baird-v-bonta",
@@ -815,7 +815,7 @@
         ],
         "sourceUrl": "https://www.courtlistener.com/docket/68961920/baird-v-bonta/",
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "arnold-v-kotek",
@@ -823,21 +823,21 @@
         "court": "Oregon Supreme Court",
         "docket": "S071885",
         "challenges": "Measure 114's permit-to-purchase system and ban on magazines over 10 rounds, under the Oregon Constitution.",
-        "status": "The Oregon Court of Appeals held Measure 114 facially constitutional Mar 12, 2025 (338 Or App 556). The Oregon Supreme Court heard argument Nov 6, 2025. No opinion found on the court's opinions page through the Oct 29, 2026 release. Pending as last verified.",
-        "statusDate": "2025-11-06",
-        "outcome": "pending",
-        "impact": "If upheld, Measure 114 becomes operative Jan 1, 2028 under HB 4145 (permit to purchase plus 10-round magazine limit). If struck, those provisions never take effect. A separate federal challenge (Oregon Firearms Federation v. Kotek) ended in a 2023 district-court judgment upholding M114. The 9th Circuit appeal has been stayed since Dec 2023 pending the magazine and assault-weapon cases.",
+        "status": "The Oregon Court of Appeals held Measure 114 facially constitutional Mar 12, 2025 (338 Or App 556). On Dec 3, 2026, the Oregon Supreme Court affirmed in part and reversed in part (376 Or 1). It held that the permit-to-purchase requirements to complete a safety course and pass an in-person proficiency test are facially unconstitutional as written and severed them; the rest of the permit program and the background check at transfer survive the facial challenge. It struck the words \"can be readily restored, changed, or converted to accept\" from the magazine definition and upheld the ban on magazines presently capable of holding more than 10 rounds. The case was remanded to the circuit court for further proceedings. Justice Garrett dissented.",
+        "statusDate": "2026-12-03",
+        "outcome": "decided",
+        "impact": "Measure 114's permit to purchase (without the course and in-person test) and its ban on magazines presently capable of holding more than 10 rounds survived the facial challenge. Measure 114 has not been implemented; the case was remanded to the circuit court for further proceedings. HB 4145 (2026 Laws ch. 120) sets Jan 1, 2028 as the date these provisions apply. As-applied challenges remain possible.",
         "stateIds": [
           "or"
         ],
         "sourceUrl": "https://www.courts.oregon.gov/publications/sc/Pages/default.aspx",
         "extraUrls": [
           "https://law.justia.com/cases/oregon/court-of-appeals/2025/a183242.html",
-          "https://trportal.courts.oregon.gov/portal/court/f28c1f7b-0af7-4462-b253-bd5371f86443/case/62e7f406-79b9-44a6-8545-95dda93112ec"
+          "https://www.courts.oregon.gov/news/Lists/ArticleNews/Attachments/2497/3b02f5a371a6294c9f1a2aaaf1aa7349-12-03-2026%20Supreme%20Court%20Opinion%20Media%20Release%20Final.pdf"
         ],
         "uncertain": true,
-        "uncertainNote": "Opinions released after Oct 29, 2026 were not confirmed. Check the Oregon Supreme Court opinions page.",
-        "lastChecked": "2026-11-21"
+        "uncertainNote": "The case is on remand to the circuit court; HB 4145 sets Jan 1, 2028 as the date the permit and magazine provisions apply.",
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "hartford-v-brown",
@@ -848,13 +848,13 @@
         "status": "Preliminary injunction denied June 6, 2023. The case remains stayed; after plaintiffs' July 15, 2026 status report, the court's July 16, 2026 notice set the next status report for two weeks after the Supreme Court decides Viramontes v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566).",
         "statusDate": "2026-07-16",
         "outcome": "stayed",
-        "impact": "Outcome is likely to follow the Supreme Court's decision in Viramontes/Grant (set for argument Dec 2, 2026).",
+        "impact": "Outcome is likely to follow the Supreme Court's decision in Viramontes/Grant (argued Dec 2, 2026).",
         "stateIds": [
           "wa"
         ],
         "sourceUrl": "https://www.courtlistener.com/docket/67264060/hartford-v-brown/",
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       },
       {
         "id": "bruen-rahimi",
@@ -878,25 +878,25 @@
           "https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf"
         ],
         "uncertain": false,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-12-05"
       }
     ],
     "noCasesNote": "No major pending cases challenging Nevada or Arizona carry laws were identified in this check (Ladd v. Hunter involves an Arizona traveler but challenges Oregon law). Both states are affected by Supreme Court rulings such as Bruen and Wolford."
   },
   "countyNotes": {
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-12-05",
     "note": "County-level notes from official sheriff pages or the sheriff's official online application portal. Fees and timelines change often, so check the linked page before applying.",
     "states": [
       {
         "stateId": "ca",
         "summary": "California CCWs are issued by the county sheriff or, for city residents, often the city police chief. Local fees, psych evaluations, gun limits and wait times vary widely. Statewide: since Sept 1, 2026, every renewal requires new fingerprints and DOJ eligibility confirmation (PC 26185; OAG 2026-DLE-14). AB 1948 raises the maximum standard license term to 3 years for licenses issued on or after Jan 1, 2027. San Jose PD's $1,591 CCW fee is challenged in United States v. San Jose (filed Sept 16, 2026).",
-        "lastChecked": "2026-11-21",
+        "lastChecked": "2026-12-05",
         "counties": [
           {
             "name": "Los Angeles",
             "agency": "LA County Sheriff (LASD)",
             "fees": "Standard: $43 at submission + $173 at issuance (effective Sept 1, 2026). Non-resident: $136 ($93 DOJ + $43) + $173. Renewal: $17 at submission + $17 at issuance (LASD fees), plus the DOJ Live Scan fingerprint fee now required for renewals ($93 standard since Sept 1, 2026). Modification: $10.",
-            "processing": "LASD publishes a CCW dashboard (newest record as of Nov 21, 2026) with application counts by month and initial/renewal processing timelines.",
+            "processing": "LASD publishes a CCW dashboard (newest record as of Dec 5, 2026) with application counts by month and initial/renewal processing timelines.",
             "policies": "LASD serves unincorporated areas and contract cities; residents of cities with their own police (e.g., LAPD) apply there. 16-hour initial / 8-hour renewal training from an LASD-approved provider, taken only after LASD tells you to. Up to 3 guns; AR-style pistols not allowed. Don't do Live Scan fingerprinting or firearms training until the CCW Unit asks you to. Non-resident applications accepted.",
             "sourceUrl": "https://lasd.org/ccw/",
             "verified": true
@@ -991,25 +991,25 @@
       {
         "stateId": "or",
         "summary": "Oregon CHLs are issued by the sheriff of your county of residence (ORS 166.291). The fees are set in statute and are the same everywhere ($100 initial + $15 OSP fingerprint fee, i.e. $115 for a new license; $75 renewal; $15 duplicate). What varies by county is appointment availability, wait times and whether the sheriff will waive residency for a contiguous-state applicant (ORS 166.291(8)). By law the license must be issued within 45 days of application if approved.",
-        "lastChecked": "2026-11-21",
+        "lastChecked": "2026-12-05",
         "counties": []
       },
       {
         "stateId": "nv",
         "summary": "Nevada CFPs are issued by county sheriffs (in Clark County, the Las Vegas Metropolitan Police Department). Each sheriff sets its own fee, up to $60 plus the background-check fee (NRS 202.3657), and must decide within 120 days (NRS 202.366). Nonresidents may apply to any Nevada sheriff. County-specific fees and wait times were not verified for this update.",
-        "lastChecked": "2026-11-21",
+        "lastChecked": "2026-12-05",
         "counties": []
       },
       {
         "stateId": "wa",
         "summary": "Washington CPLs are issued by your city police department or county sheriff. Fees are fixed by statute statewide ($36 + FBI fingerprint fee; $32 renewal), and local agencies may not add fees or requirements (RCW 9.41.070). Appointment scheduling and turnaround vary by agency within the 30/60-day statutory limit. Nonresidents may apply to any agency.",
-        "lastChecked": "2026-11-21",
+        "lastChecked": "2026-12-05",
         "counties": []
       },
       {
         "stateId": "az",
         "summary": "No county role: Arizona permits are issued statewide by the DPS Concealed Weapons Permit Unit, with the same fees and process everywhere. Permitless carry applies statewide for 21+.",
-        "lastChecked": "2026-11-21",
+        "lastChecked": "2026-12-05",
         "counties": []
       }
     ]
@@ -1090,7 +1090,7 @@
     {
       "topic": "Magazine limit",
       "ca": "Yes — >10 rounds banned incl. possession (Duncan cert pending)",
-      "or": "None in effect (M114 limit pending in court)",
+      "or": "None in effect yet (>10-round ban upheld Dec 3, 2026; applies from Jan 1, 2028)",
       "nv": "None",
       "wa": ">10-round sales/manufacture banned; possession not banned",
       "az": "None"
@@ -1106,7 +1106,7 @@
     {
       "topic": "Permit to purchase / waiting period",
       "ca": "No permit; FSC + 10-day wait",
-      "or": "None in effect (M114 permit no earlier than Jan 1, 2028)",
+      "or": "None in effect yet (M114 permit, minus course/test, from Jan 1, 2028)",
       "nv": "None",
       "wa": "10-business-day wait + training proof now; permit to purchase from May 1, 2027",
       "az": "None"
@@ -1586,7 +1586,7 @@
     {
       "id": "qa-or-measure-114",
       "question": "What is Oregon Measure 114, and does it replace the CHL?",
-      "answer": "Measure 114 would create a permit to purchase and ban magazines over 10 rounds. It is not in effect. The Oregon Supreme Court heard Arnold v. Kotek on Nov 6, 2025, and no decision had been found as of this check. HB 4145 (2026 Laws ch. 120) moved the start date for the permit-to-purchase and magazine provisions to January 1, 2028. They take effect then only if the courts don't strike or block them. M114 also requires a completed background check before any transfer. It does not replace or change the Concealed Handgun License, so track it separately.",
+      "answer": "Measure 114 creates a permit to purchase and bans large-capacity magazines. It is not in effect today. On Dec 3, 2026, the Oregon Supreme Court (Arnold v. Kotek) upheld most of it but struck the permit's safety-course and in-person proficiency-test requirements and limited the magazine ban to magazines presently capable of holding more than 10 rounds; the case goes back to the circuit court for further proceedings. HB 4145 (2026 Laws ch. 120) sets January 1, 2028 as the start date for the permit-to-purchase and magazine provisions. Once in effect, M114 also requires a completed background check before any transfer. It does not replace or change the Concealed Handgun License, so track it separately.",
       "stateIds": [
         "or"
       ],
@@ -1711,7 +1711,7 @@
     {
       "id": "qa-ca-possession-scope",
       "question": "Does this tracker cover magazine, roster, or assault-weapon laws?",
-      "answer": "At a high level, yes (added Sept 25, 2026). Each state page has a 'Magazines & assault weapons' card and a 'Buying a gun' card. California: magazines over 10 rounds banned including possession (PC 32310; Duncan v. Bonta cert petition pending), assault-weapon ban, Handgun Roster, FSC and 10-day wait. Washington: sales/manufacture bans on assault weapons (RCW 9.41.390) and >10-round magazines (RCW 9.41.370). Oregon: nothing in effect while Measure 114 is litigated. Nevada and Arizona: no state magazine or assault-weapon limits found. See the Litigation tab for challenges.",
+      "answer": "At a high level, yes (added Sept 25, 2026). Each state page has a 'Magazines & assault weapons' card and a 'Buying a gun' card. California: magazines over 10 rounds banned including possession (PC 32310; Duncan v. Bonta cert petition pending), assault-weapon ban, Handgun Roster, FSC and 10-day wait. Washington: sales/manufacture bans on assault weapons (RCW 9.41.390) and >10-round magazines (RCW 9.41.370). Oregon: nothing in effect today; HB 4145 sets Jan 1, 2028 for Measure 114's permit and magazine limit, as narrowed by the Oregon Supreme Court on Dec 3, 2026. Nevada and Arizona: no state magazine or assault-weapon limits found. See the Litigation tab for challenges.",
       "stateIds": [
         "ca",
         "or",
@@ -1988,7 +1988,7 @@
     {
       "id": "qa-litigation-overview",
       "question": "What major court cases could change carry or gun laws in these states?",
-      "answer": "Key tracked cases (Sept 25, 2026). Decided: Wolford v. Lopez (June 25, 2026), which struck Hawaii's private-property default rule. CA's rule is already blocked by a court order in May/Carralero, and Wolford makes it very likely to be struck. Pending at the Supreme Court: Duncan v. Bonta (CA magazine ban) and Gator's Custom Guns v. Washington (WA magazine sales ban). Granted and set for argument Dec 2, 2026: Viramontes/Grant (assault-weapon bans). Pending before the 9th Circuit en banc: Rhode v. Bonta (CA ammo checks) and Baird v. Bonta (CA open carry). Also pending: May/Carralero (CA SB 2 places; district court), Arnold v. Kotek (OR Measure 114; Oregon Supreme Court) and Hartford v. Brown (WA assault weapons; stayed). See the Litigation tab. Newly filed (no rulings yet): United States v. City of San Jose (N.D. Cal., filed Sept 16, 2026; DOJ challenge to SJPD's $1,591 CCW fee) and Ladd v. Hunter (D. Or., filed Sept 11, 2026; challenges Oregon's refusal to license or recognize most non-residents, and Salem's loaded-carry ban).",
+      "answer": "Key tracked cases (Sept 25, 2026). Decided: Wolford v. Lopez (June 25, 2026), which struck Hawaii's private-property default rule. CA's rule is already blocked by a court order in May/Carralero, and Wolford makes it very likely to be struck. Pending at the Supreme Court: Duncan v. Bonta (CA magazine ban) and Gator's Custom Guns v. Washington (WA magazine sales ban). Granted and set for argument Dec 2, 2026: Viramontes/Grant (assault-weapon bans). Pending before the 9th Circuit en banc: Rhode v. Bonta (CA ammo checks) and Baird v. Bonta (CA open carry). Also pending: May/Carralero (CA SB 2 places; district court), Arnold v. Kotek (OR Measure 114; Oregon Supreme Court) (Arnold decided Dec 3, 2026) and Hartford v. Brown (WA assault weapons; stayed). See the Litigation tab. Newly filed (no rulings yet): United States v. City of San Jose (N.D. Cal., filed Sept 16, 2026; DOJ challenge to SJPD's $1,591 CCW fee) and Ladd v. Hunter (D. Or., filed Sept 11, 2026; challenges Oregon's refusal to license or recognize most non-residents, and Salem's loaded-carry ban).",
       "stateIds": [
         "ca",
         "or",
@@ -2029,7 +2029,7 @@
     {
       "id": "qa-litigation-magazines",
       "question": "Is California's magazine ban still in effect? What about Washington's?",
-      "answer": "Yes, both. California's ban on magazines over 10 rounds (including possession) was upheld by the 9th Circuit en banc in Duncan v. Bonta (Mar 20, 2025). The cert petition (No. 25-198) is pending, and California has asked the Court to hold it for the assault-weapon cases set for argument Dec 2, 2026. Washington's sales ban was upheld by the WA Supreme Court (May 8, 2025), and its cert petition (Gator's, No. 25-153) is also pending.",
+      "answer": "Yes, both. California's ban on magazines over 10 rounds (including possession) was upheld by the 9th Circuit en banc in Duncan v. Bonta (Mar 20, 2025). The cert petition (No. 25-198) is pending, and California has asked the Court to hold it for the assault-weapon cases argued Dec 2, 2026. Washington's sales ban was upheld by the WA Supreme Court (May 8, 2025), and its cert petition (Gator's, No. 25-153) is also pending.",
       "stateIds": [
         "ca",
         "wa"
