@@ -34,8 +34,8 @@ function sourceChecks() {
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
   const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 
-  ok(sw.includes('const CACHE = "carry-tracker-v23"'), "sw.js cache is carry-tracker-v23");
-  ok(!sw.includes("carry-tracker-v22"), "sw.js no longer references v22");
+  ok(sw.includes('const CACHE = "carry-tracker-v24"'), "sw.js cache is carry-tracker-v24");
+  ok(!sw.includes("carry-tracker-v23"), "sw.js no longer references v23");
 
   ok(
     /if \(fromUser\) \{\s*jumpToViewTop\(\);\s*revealTab\(activeTab\);\s*\}/.test(app),
