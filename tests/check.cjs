@@ -275,6 +275,39 @@ async function runBrowser() {
     await page.close();
   }
 
+  // Litigation impact label: decided cards say what the ruling changed; others keep the old label
+  for (const width of [390, 320]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: 2 });
+    await page.goto(origin + "/#litigation", { waitUntil: "networkidle" });
+    await waitReady(page);
+    await page.waitForSelector("#case-rhode-v-bonta");
+    const labels = await page.$$eval("#view-litigation .case-card", (cards) =>
+      cards.map((card) => {
+        const dts = [...card.querySelectorAll(".case-facts dt")];
+        const dt = dts.find((d) => /^what (a|the) ruling/i.test(d.textContent.trim()));
+        const outcome = [...card.classList].map((c) => c.match(/^outcome-(.+)$/)).find(Boolean);
+        return {
+          id: card.id.replace(/^case-/, ""),
+          outcome: outcome ? outcome[1] : "",
+          label: dt ? dt.textContent.trim() : null,
+          shown: dt ? getComputedStyle(dt).textTransform : null,
+        };
+      })
+    );
+    for (const id of ["baird-v-bonta", "arnold-v-kotek"]) {
+      const c = labels.find((l) => l.id === id);
+      ok(!!c && c.outcome === "decided" && c.label === "What the ruling changed", width + " decided card " + id + " labels its impact \"What the ruling changed\" (got " + (c ? JSON.stringify(c) : "missing") + ")");
+      ok(!!c && c.shown === "uppercase", width + " decided card " + id + " label renders uppercase (" + (c ? c.shown : "missing") + ")");
+    }
+    const rhode = labels.find((l) => l.id === "rhode-v-bonta");
+    ok(!!rhode && rhode.outcome === "pending" && rhode.label === "What a ruling would change", width + " pending card rhode-v-bonta keeps \"What a ruling would change\" (got " + (rhode ? JSON.stringify(rhode) : "missing") + ")");
+    const decidedWrong = labels.filter((l) => l.outcome === "decided" && l.label !== null && l.label !== "What the ruling changed");
+    const otherWrong = labels.filter((l) => l.outcome !== "decided" && l.label !== null && l.label !== "What a ruling would change");
+    ok(decidedWrong.length === 0, width + " every decided card with an impact uses the new label (" + (decidedWrong.map((l) => l.id).join(",") || "none wrong") + ")");
+    ok(otherWrong.length === 0, width + " every non-decided card with an impact keeps the old label (" + (otherWrong.map((l) => l.id).join(",") || "none wrong") + ")");
+    await page.close();
+  }
+
   await browser.close();
 }
 

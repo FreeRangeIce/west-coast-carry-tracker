@@ -1097,7 +1097,7 @@
         <dl class="case-facts">
           <dt>Challenges</dt><dd>${escapeHtml(c.challenges)}</dd>
           <dt>Status <span class="case-date">(latest court event: ${nbspDates(escapeHtml(formatDate(c.statusDate)))})</span></dt><dd>${nbspDates(escapeHtml(c.status))}</dd>
-          ${String(c.impact == null ? "" : c.impact).trim() ? `<dt>What a ruling would change</dt><dd>${escapeHtml(c.impact)}</dd>` : ""}
+          ${String(c.impact == null ? "" : c.impact).trim() ? `<dt>${c.outcome === "decided" ? "What the ruling changed" : "What a ruling would change"}</dt><dd>${escapeHtml(c.impact)}</dd>` : ""}
         </dl>
         ${c.uncertainNote ? `<p class="callout caution"><strong>Uncertain:</strong> ${nbspDates(escapeHtml(c.uncertainNote))}</p>` : ""}
         <p class="case-src"><a href="${escapeHtml(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Primary source</a>${(c.extraUrls || [])
