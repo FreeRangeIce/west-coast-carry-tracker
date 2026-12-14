@@ -275,7 +275,7 @@ async function runBrowser() {
     await page.close();
   }
 
-  // Litigation impact label: decided cards say what the ruling changed; others keep the old label
+  // Litigation impact label: decided cards say what the ruling means; others keep the old label
   for (const width of [390, 320]) {
     const page = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: 2 });
     await page.goto(origin + "/#litigation", { waitUntil: "networkidle" });
@@ -296,15 +296,55 @@ async function runBrowser() {
     );
     for (const id of ["baird-v-bonta", "arnold-v-kotek"]) {
       const c = labels.find((l) => l.id === id);
-      ok(!!c && c.outcome === "decided" && c.label === "What the ruling changed", width + " decided card " + id + " labels its impact \"What the ruling changed\" (got " + (c ? JSON.stringify(c) : "missing") + ")");
+      ok(!!c && c.outcome === "decided" && c.label === "What the ruling means", width + " decided card " + id + " labels its impact \"What the ruling means\" (got " + (c ? JSON.stringify(c) : "missing") + ")");
       ok(!!c && c.shown === "uppercase", width + " decided card " + id + " label renders uppercase (" + (c ? c.shown : "missing") + ")");
     }
     const rhode = labels.find((l) => l.id === "rhode-v-bonta");
     ok(!!rhode && rhode.outcome === "pending" && rhode.label === "What a ruling would change", width + " pending card rhode-v-bonta keeps \"What a ruling would change\" (got " + (rhode ? JSON.stringify(rhode) : "missing") + ")");
-    const decidedWrong = labels.filter((l) => l.outcome === "decided" && l.label !== null && l.label !== "What the ruling changed");
+    const decidedWrong = labels.filter((l) => l.outcome === "decided" && l.label !== null && l.label !== "What the ruling means");
     const otherWrong = labels.filter((l) => l.outcome !== "decided" && l.label !== null && l.label !== "What a ruling would change");
     ok(decidedWrong.length === 0, width + " every decided card with an impact uses the new label (" + (decidedWrong.map((l) => l.id).join(",") || "none wrong") + ")");
     ok(otherWrong.length === 0, width + " every non-decided card with an impact keeps the old label (" + (otherWrong.map((l) => l.id).join(",") || "none wrong") + ")");
+    await page.close();
+  }
+
+  // Empty impact (Yukutake, decided) shows no impact label; Q&A source titles for the Baird opinion PDF
+  for (const width of [390, 320]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: 2 });
+    await page.goto(origin + "/#litigation", { waitUntil: "networkidle" });
+    await waitReady(page);
+    const yuku = await page.$eval("#case-yukutake-v-lopez", (card) => ({
+      decided: card.classList.contains("outcome-decided"),
+      dts: [...card.querySelectorAll(".case-facts dt")].map((d) => d.textContent.trim()),
+      dds: card.querySelectorAll(".case-facts dd").length,
+      rulingText: /what (a|the) ruling/i.test(card.textContent),
+    }));
+    ok(yuku.decided && !yuku.rulingText && yuku.dts.length === yuku.dds, width + " Yukutake (decided, empty impact) shows no impact label (" + JSON.stringify(yuku) + ")");
+
+    const bairdTitle = "Baird v. Bonta, 9th Cir. en banc opinion (Dec 8, 2026)";
+    const pdf = "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf";
+    for (const [q, slug] of [
+      ["What's the status of California's ammo background checks (Rhode) and open-carry case (Baird)?", "qa-rhode-baird"],
+      ["What major court cases could change carry or gun laws in these states?", "qa-litigation-overview"],
+    ]) {
+      await page.goto(origin + "/?n=" + Date.now() + "#ask", { waitUntil: "networkidle" });
+      await waitReady(page);
+      await page.fill("#ask-input", q);
+      await page.locator(".ask-submit").click();
+      await page.waitForSelector("#ask-results .result-card");
+      const links = await page.$$eval("#ask-results .result-card", (cards, q) => {
+        const card = cards.find((c) => c.querySelector(".result-title").textContent.trim() === q);
+        return card ? [...card.querySelectorAll(".result-sources a")].map((a) => ({ text: a.textContent.trim(), href: a.getAttribute("href") })) : null;
+      }, q);
+      const hit = links && links.find((l) => l.href === pdf);
+      ok(!!hit && hit.text === bairdTitle, width + " " + slug + " shows the Baird opinion PDF as \"" + bairdTitle + "\" (got " + JSON.stringify(hit) + ")");
+      if (slug === "qa-rhode-baird") {
+        const rhode = links && links.find((l) => l.href === "https://www.ca9.uscourts.gov/cases/en-banc/");
+        ok(!!rhode && rhode.text === "Rhode v. Bonta — 9th Circuit (en banc)", width + " qa-rhode-baird keeps the Rhode link title (" + JSON.stringify(rhode) + ")");
+      }
+      const raw = links ? links.filter((l) => /^cdn\.ca9\.uscourts\.gov/.test(l.text)) : [];
+      ok(raw.length === 0, width + " " + slug + " has no raw-URL source title");
+    }
     await page.close();
   }
 

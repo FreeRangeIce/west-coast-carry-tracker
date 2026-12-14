@@ -132,6 +132,14 @@
     litigationCases().forEach((c) => {
       if (c.sourceUrl && !byUrl[c.sourceUrl]) byUrl[c.sourceUrl] = c.name + " — " + (c.court || "docket");
     });
+    // Display titles for source links that are not a case's primary sourceUrl.
+    const sourceTitleOverrides = {
+      "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf":
+        "Baird v. Bonta, 9th Cir. en banc opinion (Dec 8, 2026)",
+    };
+    Object.keys(sourceTitleOverrides).forEach((u) => {
+      byUrl[u] = sourceTitleOverrides[u];
+    });
     return urls.map((url) => ({
       url: url,
       title: byUrl[url] || url.replace(/^https?:\/\//, "").slice(0, 60),
@@ -1097,7 +1105,7 @@
         <dl class="case-facts">
           <dt>Challenges</dt><dd>${escapeHtml(c.challenges)}</dd>
           <dt>Status <span class="case-date">(latest court event: ${nbspDates(escapeHtml(formatDate(c.statusDate)))})</span></dt><dd>${nbspDates(escapeHtml(c.status))}</dd>
-          ${String(c.impact == null ? "" : c.impact).trim() ? `<dt>${c.outcome === "decided" ? "What the ruling changed" : "What a ruling would change"}</dt><dd>${escapeHtml(c.impact)}</dd>` : ""}
+          ${String(c.impact == null ? "" : c.impact).trim() ? `<dt>${c.outcome === "decided" ? "What the ruling means" : "What a ruling would change"}</dt><dd>${escapeHtml(c.impact)}</dd>` : ""}
         </dl>
         ${c.uncertainNote ? `<p class="callout caution"><strong>Uncertain:</strong> ${nbspDates(escapeHtml(c.uncertainNote))}</p>` : ""}
         <p class="case-src"><a href="${escapeHtml(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Primary source</a>${(c.extraUrls || [])
