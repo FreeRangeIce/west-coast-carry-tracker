@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-05",
+  "lastReviewed": "2026-12-26",
   "schemaVersion": 2,
   "disclaimer": "NOT LEGAL ADVICE. This tracker summarizes publicly available high-level information about firearm and concealed-carry rules in California, Oregon, Nevada, Washington, and Arizona for personal reference only. Laws change, court orders enjoin or restore rules, and local rules apply. Always verify with official statutes, attorney general / DPS / licensing-agency guidance, and a licensed attorney before carrying or traveling.",
   "monitoringNote": "Curated data for CA, OR, NV, WA and AZ, the reciprocity matrix, tracked court cases and county notes is updated by hand when changes are verified against official sources. Updates are not automatic or daily. Check the Last reviewed date and verify before relying on anything here. This is not live web search.",
@@ -16,14 +16,14 @@
     }
   },
   "lastCheckedBySection": {
-    "states": "2026-12-05",
-    "reciprocityMatrix": "2026-12-05",
-    "litigation": "2026-12-05",
-    "countyNotes": "2026-12-05",
-    "compare": "2026-12-05",
-    "topics": "2026-12-05",
-    "qa": "2026-12-05",
-    "updates": "2026-12-05"
+    "states": "2026-12-26",
+    "reciprocityMatrix": "2026-12-26",
+    "litigation": "2026-12-26",
+    "countyNotes": "2026-12-26",
+    "compare": "2026-12-26",
+    "topics": "2026-12-26",
+    "qa": "2026-12-26",
+    "updates": "2026-12-26"
   },
   "states": [
     {
@@ -47,7 +47,7 @@
       ],
       "travelerTip": "Out-of-state permits are not valid for concealed carry in CA. Unloaded, secured interstate transport may have federal safe-passage protections — verify FOPA and CA rules. Bringing in or possessing magazines over 10 rounds is illegal in California (PC 32310), including for visitors.",
       "possessionNotes": "California has extensive magazine, assault-weapon, roster and ammunition rules beyond CCW. OAG Information Bulletin 2026-DLE-16 (Sept 18, 2026) reminds dealers and LE that silencers, short-barreled rifles/shotguns, and firearms not immediately recognizable as firearms remain illegal under California Penal Code even after a limited ND Texas ruling on the federal NFA (Silencer Shop Foundation v. ATF). This tracker summarizes possession rules at a high level only; check the linked statutes and the Litigation tab for current court status.",
-      "lastReviewed": "2026-12-05",
+      "lastReviewed": "2026-12-26",
       "sources": [
         {
           "title": "CA DOJ CCW License FAQs",
@@ -132,7 +132,7 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26150"
         }
       ],
-      "lastChecked": "2026-12-05"
+      "lastChecked": "2026-12-26"
     },
     {
       "id": "or",
@@ -156,7 +156,7 @@
       "travelerTip": "Out-of-state permits are not recognized in Oregon. Without an Oregon CHL, you may not carry a handgun concealed on your person or keep one concealed and readily accessible in a vehicle (anywhere in the passenger compartment; ORS 166.250(1)(b), (4)). Some cities also ban loaded carry in public for people without a CHL (ORS 166.173). Check the rules for storing a handgun in a vehicle before you drive in.",
       "measure114Note": "On Dec 3, 2026, the Oregon Supreme Court (Arnold v. Kotek, 376 Or 1) upheld most of Measure 114 but struck the permit's safety-course and in-person proficiency-test requirements and narrowed the magazine ban to magazines presently capable of holding more than 10 rounds. The case returns to the circuit court for further proceedings. HB 4145 (2026 Laws, ch. 120) sets Jan 1, 2028 as the date the permit-to-purchase and magazine provisions apply. Track separately from CHL — do not conflate with CHL.",
       "possessionNotes": "High-level only: CHL framework is separate from Measure 114 permit-to-purchase litigation. Verify both tracks independently.",
-      "lastReviewed": "2026-12-05",
+      "lastReviewed": "2026-12-26",
       "sources": [
         {
           "title": "ORS Chapter 166 (official, 2025 edition) — 166.291, 166.292, 166.370, 166.377",
@@ -194,7 +194,7 @@
           "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0120.pdf"
         }
       ],
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-26",
       "reciprocityOutNote": "Among the five states here, only Arizona honors an Oregon CHL (21+). CA, NV and WA do not."
     },
     {
@@ -248,7 +248,7 @@
       ],
       "travelerTip": "If your home-state permit is on the NV DPS recognition list, concealed carry may be allowed under that recognition — verify the current PDF list. California, Oregon and Washington permits are not recognized; Arizona permits are.",
       "possessionNotes": "High-level only: Concealed carry without a Nevada or recognized permit is a serious crime. Open carry rules differ — do not conflate.",
-      "lastReviewed": "2026-12-05",
+      "lastReviewed": "2026-12-26",
       "sources": [
         {
           "title": "NV DPS 2026 CCW Recognition List (effective July 1, 2026)",
@@ -280,7 +280,7 @@
       "purchaseRules": "No permit to purchase or waiting period found in NRS Chapter 202. Nevada requires background checks on most private-party transfers (NRS 202.2547) in addition to federal dealer checks — verify current text.",
       "recentLegislation": [],
       "recentLegislationNote": "No 2025–2026 Nevada carry-law changes were verified for this update. The 2026 DPS recognition list took effect July 1, 2026. Nevada's legislature meets in odd years; watch the 2027 session.",
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-26",
       "recognizedStatesSource": "Nevada DPS RCCD recognition list",
       "reciprocityOutNote": "Among the five states here, only Arizona honors a Nevada CFP (AZ honors all valid permits). CA, OR and WA do not.",
       "nonResidentNote": "Nonresidents may apply to the sheriff of any Nevada county (NRS 202.3657)."
@@ -350,8 +350,8 @@
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.390"
         }
       ],
-      "lastReviewed": "2026-12-05",
-      "lastChecked": "2026-12-05",
+      "lastReviewed": "2026-12-26",
+      "lastChecked": "2026-12-26",
       "sources": [
         {
           "title": "RCW 9.41.070 Concealed pistol license",
@@ -474,8 +474,8 @@
           "uncertain": false
         }
       ],
-      "lastReviewed": "2026-12-05",
-      "lastChecked": "2026-12-05",
+      "lastReviewed": "2026-12-26",
+      "lastChecked": "2026-12-26",
       "sources": [
         {
           "title": "ARS 13-3112 Concealed weapons permit; reciprocity",
@@ -517,7 +517,7 @@
     }
   ],
   "reciprocityMatrix": {
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-26",
     "description": "Row = the state you are carrying IN. Column = the state that issued your permit. \"Yes\" means the row state honors a valid permit from that state for concealed carry (conditions apply; Arizona requires the holder to be 21+, legally present and not a prohibited possessor). Arizona also allows permitless concealed carry for anyone 21+ who may legally possess a firearm.",
     "states": [
       "ca",
@@ -602,7 +602,7 @@
     ]
   },
   "litigation": {
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-26",
     "note": "Status summarized from court dockets, official court pages, and party or agency filings. Cases move fast — always check the linked source. 'Partly uncertain' means part of the status could not be confirmed from an official source.",
     "cases": [
       {
@@ -611,14 +611,17 @@
         "court": "9th Circuit (en banc)",
         "docket": "No. 21-16756",
         "challenges": "Hawaii's shall-issue firearm licensing regime.",
-        "status": "The en banc court (opinion by Judge Owens; dissents by Judges R. Nelson, Forrest and VanDyke) reversed the district court's injunction against Hawaii's shall-issue firearm licensing regime on Second Amendment grounds and remanded for further proceedings.",
-        "statusDate": "2026-09-22",
+        "status": "The en banc court (opinion by Judge Owens; dissents by Judges R. Nelson, Forrest and VanDyke) reversed the district court's injunction against Hawaii's shall-issue firearm licensing regime on Second Amendment grounds and remanded for further proceedings (mandate issued Oct 26, 2026). On Dec 15, 2026, petitioners filed a petition for a writ of certiorari at the U.S. Supreme Court (Yukutake v. Dvonch, No. 26-769; response due Jan 19, 2027).",
+        "statusDate": "2026-12-15",
         "outcome": "decided",
         "impact": "",
         "stateIds": [],
         "sourceUrl": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/22/21-16756.pdf",
+        "extraUrls": [
+          "https://www.supremecourt.gov/docket/docketfiles/html/public/26-769.html"
+        ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "wolford-v-lopez",
@@ -635,7 +638,7 @@
         ],
         "sourceUrl": "https://www.supremecourt.gov/opinions/25pdf/24-1046_nmio.pdf",
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "may-carralero-v-bonta",
@@ -656,7 +659,7 @@
           "https://www.courtlistener.com/docket/67788828/in-re-senate-bill-2-litigation/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "us-v-san-jose",
@@ -664,8 +667,8 @@
         "court": "U.S. District Court, N.D. Cal.",
         "docket": "No. 5:26-cv-10508",
         "challenges": "San Jose's CCW application fee of $1,591 (Res. No. 2026-183; 20% / $318 up front, balance at issuance) and applicant-paid psychological testing as allegedly 'exorbitant fees' that deny ordinary citizens the right to public carry (Bruen n.9), brought under 34 U.S.C. § 12601.",
-        "status": "Complaint filed Sept 16, 2026 by the U.S. Department of Justice Civil Rights Division (Second Amendment Section). An amended complaint filed Sept 29, 2026 names the City of San Jose as the only defendant. The First Amended Complaint challenges (1) the $1,591 CCW application fee (Res. 2026-183), (2) SJPD’s applicant-funded psychological testing policy, and (3) the City’s firearm liability-insurance mandate and annual gun-harm-reduction fee (S.J. Mun. Code §§ 10.32.210, 10.32.215), asking the court to revisit its 2023 insurance ruling after Wolford. Seeks declaratory and permanent injunctive relief. No merits ruling yet. On Sept 29 the case was reassigned to District Judge P. Casey Pitts. An Oct 7 stipulation extended the city's time to respond, and the summons was returned executed Oct 14. On Nov 2, 2026, the City answered the First Amended Complaint (ECF 19). The joint case management statement is due Dec 10, 2026; the initial case management conference is Dec 17, 2026 at 2:00 PM. Fee remains in effect unless enjoined.",
-        "statusDate": "2026-11-02",
+        "status": "Complaint filed Sept 16, 2026 by the U.S. Department of Justice Civil Rights Division (Second Amendment Section). An amended complaint filed Sept 29, 2026 names the City of San Jose as the only defendant. The First Amended Complaint challenges (1) the $1,591 CCW application fee (Res. 2026-183), (2) SJPD’s applicant-funded psychological testing policy, and (3) the City’s firearm liability-insurance mandate and annual gun-harm-reduction fee (S.J. Mun. Code §§ 10.32.210, 10.32.215), asking the court to revisit its 2023 insurance ruling after Wolford. Seeks declaratory and permanent injunctive relief. No merits ruling yet. On Sept 29 the case was reassigned to District Judge P. Casey Pitts. On Nov 2, 2026, the City answered the First Amended Complaint (ECF 19). After the Dec 17, 2026 initial case management conference, Judge Pitts entered a Case Management Order on Dec 21, 2026 (ECF 27) setting fact discovery to close July 30, 2027, ADR by Aug 13, 2027, expert discovery cutoff Oct 8, 2027, and cross-motions for summary judgment due Sept 10, 2027 (or Nov 8, 2027 if experts are designated). Fee remains in effect unless enjoined.",
+        "statusDate": "2026-12-21",
         "outcome": "pending",
         "impact": "If successful, could force San Jose (and potentially other high-fee CA licensing authorities) to lower CCW fees. For now it is a newly filed challenge only — SJPD's fee stays in effect unless a court orders otherwise. (San Jose residents may also be able to apply to the Santa Clara County Sheriff. See County notes.)",
         "stateIds": [
@@ -678,7 +681,7 @@
           "https://www.courtlistener.com/docket/74798613/united-states-v-san-jose/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "us-v-glendale",
@@ -697,7 +700,7 @@
           "https://www.courtlistener.com/docket/75091830/united-states-v-city-of-glendale-california/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "ladd-v-hunter",
@@ -705,8 +708,8 @@
         "court": "U.S. District Court, D. Or. (Eugene)",
         "docket": "No. 6:26-cv-01883",
         "challenges": "Oregon's county-residency rule for CHLs (ORS 166.291(1)(c)) and contiguous-state waiver limit (ORS 166.291(8)); Oregon's non-recognition of out-of-state permits; ORS 166.173 local authority to ban loaded open carry; and Salem Code § 95.095 loaded-firearm ban for people without a CHL — alleged to create a total public-carry ban for most nonresidents (e.g., Arizona residents).",
-        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 12 the court extended the City of Salem's deadline to respond to Dec 4, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). On Nov 23, 2026, the case was reassigned to District Judge Mustafa T. Kasubhai. In a Nov 24 response, Sheriff Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but is not persuaded that ORS 166.291(1)(c) is. The court entered a case management order on Nov 25. Plaintiffs filed a reply supporting their partial summary judgment motion Nov 30, and the City of Salem answered the complaint Dec 4, 2026. The initial Sept 11 order set discovery to close Jan 11, 2027, but the Nov 25 order requires a joint Rule 26(f) report within 21 days after all defendants answer, after which the court will set the schedule. No merits ruling.",
-        "statusDate": "2026-12-04",
+        "status": "Complaint filed Sept 11, 2026. On Sept 21 the court certified the constitutional challenge to Oregon's AG (the state could intervene by Nov 10, 2026); no intervention appears on the docket. Sheriff Hunter answered Nov 13, 2026. On Nov 20, 2026, plaintiffs moved for partial summary judgment against Sheriff Hunter on ORS 166.291(1)(c) and (8). On Nov 23, 2026, the case was reassigned to District Judge Mustafa T. Kasubhai. In a Nov 24 response, Sheriff Hunter supports declaring the ORS 166.291(8) bar on licensing residents of non-contiguous states unconstitutional, but is not persuaded that ORS 166.291(1)(c) is. The court entered a case management order on Nov 25. Plaintiffs replied Nov 30, and the City of Salem answered Dec 4, 2026. On Dec 18, 2026 (ECF 26), Judge Kasubhai set oral argument on plaintiffs' partial summary judgment motion against Sheriff Hunter for Feb 16, 2027 at 9:30 AM in Eugene. No merits ruling.",
+        "statusDate": "2026-12-18",
         "outcome": "pending",
         "impact": "If successful, would directly affect travelers from AZ (and other non-contiguous states) who cannot get an Oregon CHL and whose home permits Oregon does not honor. Also challenges Salem (and by implication similar city) loaded-carry bans that close the open-carry alternative. Pending only — current Oregon rules remain in effect.",
         "stateIds": [
@@ -718,7 +721,7 @@
           "https://www.pacermonitor.com/public/case/66747861/Ladd_et_al_v_Hunter_et_al"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "duncan-v-bonta",
@@ -738,7 +741,7 @@
         "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-198.html",
         "uncertain": true,
         "uncertainNote": "Whether the Court is formally holding the petition for Viramontes/Grant is inferred from the docket, not stated in an order.",
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "viramontes-grant",
@@ -760,7 +763,7 @@
           "https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "gators-v-washington",
@@ -778,7 +781,7 @@
         "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-153.html",
         "uncertain": true,
         "uncertainNote": "Whether the petition is formally being held is not stated in an order.",
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "rhode-v-bonta",
@@ -786,7 +789,7 @@
         "court": "9th Circuit (en banc)",
         "docket": "No. 24-542",
         "challenges": "California's point-of-sale background checks for ammunition purchases (Prop 63 / SB 1235).",
-        "status": "A panel struck down the checks July 24, 2025. Rehearing en banc was granted Dec 1, 2025, vacating that ruling. Argued en banc Mar 25, 2026. No decision posted on the 9th Circuit's en banc page as of Dec 5, 2026. Ammo checks remain in effect.",
+        "status": "A panel struck down the checks July 24, 2025. Rehearing en banc was granted Dec 1, 2025, vacating that ruling. Argued en banc Mar 25, 2026. No decision posted on the 9th Circuit's en banc page as of Dec 26, 2026. Ammo checks remain in effect.",
         "statusDate": "2026-03-25",
         "outcome": "pending",
         "impact": "A ruling for the challengers would end California's ammunition background-check requirement. A ruling for the state keeps it.",
@@ -798,7 +801,7 @@
           "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/01/24-542.pdf"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "baird-v-bonta",
@@ -819,7 +822,7 @@
           "https://www.ca9.uscourts.gov/cases/en-banc/"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-14"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "arnold-v-kotek",
@@ -841,7 +844,7 @@
         ],
         "uncertain": true,
         "uncertainNote": "The case is on remand to the circuit court; HB 4145 sets Jan 1, 2028 as the date the permit and magazine provisions apply.",
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "hartford-v-brown",
@@ -858,7 +861,7 @@
         ],
         "sourceUrl": "https://www.courtlistener.com/docket/67264060/hartford-v-brown/",
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       },
       {
         "id": "bruen-rahimi",
@@ -882,26 +885,26 @@
           "https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf"
         ],
         "uncertain": false,
-        "lastChecked": "2026-12-05"
+        "lastChecked": "2026-12-26"
       }
     ],
     "noCasesNote": "No major pending cases challenging Nevada or Arizona carry laws were identified in this check (Ladd v. Hunter involves an Arizona traveler but challenges Oregon law). Both states are affected by Supreme Court rulings such as Bruen and Wolford."
   },
   "countyNotes": {
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-26",
     "note": "County-level notes from official sheriff pages or the sheriff's official online application portal. Fees and timelines change often, so check the linked page before applying.",
     "states": [
       {
         "stateId": "ca",
         "summary": "California CCWs are issued by the county sheriff or, for city residents, often the city police chief. Local fees, psych evaluations, gun limits and wait times vary widely. Statewide: since Sept 1, 2026, every renewal requires new fingerprints and DOJ eligibility confirmation (PC 26185; OAG 2026-DLE-14). AB 1948 raises the maximum standard license term to 3 years for licenses issued on or after Jan 1, 2027. San Jose PD's $1,591 CCW fee is challenged in United States v. San Jose (filed Sept 16, 2026).",
-        "lastChecked": "2026-12-05",
+        "lastChecked": "2026-12-26",
         "counties": [
           {
             "name": "Los Angeles",
             "agency": "LA County Sheriff (LASD)",
             "fees": "Standard: $43 at submission + $173 at issuance (effective Sept 1, 2026). Non-resident: $136 ($93 DOJ + $43) + $173. Renewal: $17 at submission + $17 at issuance (LASD fees), plus the DOJ Live Scan fingerprint fee now required for renewals ($93 standard since Sept 1, 2026). Modification: $10.",
             "processing": "LASD publishes a CCW dashboard (newest record as of Dec 5, 2026) with application counts by month and initial/renewal processing timelines.",
-            "policies": "LASD serves unincorporated areas and contract cities; residents of cities with their own police (e.g., LAPD) apply there. 16-hour initial / 8-hour renewal training from an LASD-approved provider, taken only after LASD tells you to. Up to 3 guns; AR-style pistols not allowed. Don't do Live Scan fingerprinting or firearms training until the CCW Unit asks you to. Non-resident applications accepted.",
+            "policies": "LASD serves unincorporated areas and contract cities; residents of cities with their own police (e.g., LAPD) apply there. 16-hour initial / 8-hour renewal training from an LASD-approved provider, taken only after LASD tells you to. Up to 3 guns; AR-style pistols not allowed. Don't do Live Scan fingerprinting or firearms training until the CCW Unit asks you to. Non-resident applications accepted. LASD's CCW page notes that AB 1948's new 3-year maximum applies to licenses issued on or after Jan 1, 2027, subject to statutory requirements and LASD's issuance period.",
             "sourceUrl": "https://lasd.org/ccw/",
             "verified": true
           },
@@ -910,7 +913,7 @@
             "agency": "San Diego County Sheriff",
             "fees": "Fee breakdown is posted on the sheriff's CCW page. Specific dollar amounts not confirmed from the official page for this update.",
             "processing": "Sheriff's April 2025 release: about 8 months from application to issuance; about 90 days after your appointment for a decision; renewals about 8 weeks. Renew no earlier than 60 days before expiration.",
-            "policies": "Sheriff issues for the whole county, including cities. One in-person appointment. Training (16 hours initial / 8 hours renewal) is taken after approval. No expedited appointments. Non-residents and military stationed in San Diego may apply.",
+            "policies": "Sheriff issues for the whole county, including cities. One in-person appointment. Training (16 hours initial / 8 hours renewal) is taken after approval. No expedited appointments. Non-residents and military stationed in San Diego may apply. SDSD's CCW page posts an AB 1948 notice for the Jan 1, 2027 3-year term (not retroactive) and notes that CA DOJ has not yet provided guidance on which applicants qualify for the 3-year license.",
             "sourceUrl": "https://www.sdsheriff.gov/i-want-to/get-a-permit-or-license/regulatory-licenses-and-fees/concealed-weapons-license",
             "extraUrls": [
               "https://www.sdsheriff.gov/Home/Components/News/News/3334/514"
@@ -994,25 +997,25 @@
       {
         "stateId": "or",
         "summary": "Oregon CHLs are issued by the sheriff of your county of residence (ORS 166.291). The fees are set in statute and are the same everywhere ($100 initial + $15 OSP fingerprint fee, i.e. $115 for a new license; $75 renewal; $15 duplicate). What varies by county is appointment availability, wait times and whether the sheriff will waive residency for a contiguous-state applicant (ORS 166.291(8)). By law the license must be issued within 45 days of application if approved.",
-        "lastChecked": "2026-12-05",
+        "lastChecked": "2026-12-26",
         "counties": []
       },
       {
         "stateId": "nv",
         "summary": "Nevada CFPs are issued by county sheriffs (in Clark County, the Las Vegas Metropolitan Police Department). Each sheriff sets its own fee, up to $60 plus the background-check fee (NRS 202.3657), and must decide within 120 days (NRS 202.366). Nonresidents may apply to any Nevada sheriff. County-specific fees and wait times were not verified for this update.",
-        "lastChecked": "2026-12-05",
+        "lastChecked": "2026-12-26",
         "counties": []
       },
       {
         "stateId": "wa",
         "summary": "Washington CPLs are issued by your city police department or county sheriff. Fees are fixed by statute statewide ($36 + FBI fingerprint fee; $32 renewal), and local agencies may not add fees or requirements (RCW 9.41.070). Appointment scheduling and turnaround vary by agency within the 30/60-day statutory limit. Nonresidents may apply to any agency.",
-        "lastChecked": "2026-12-05",
+        "lastChecked": "2026-12-26",
         "counties": []
       },
       {
         "stateId": "az",
         "summary": "No county role: Arizona permits are issued statewide by the DPS Concealed Weapons Permit Unit, with the same fees and process everywhere. Permitless carry applies statewide for 21+.",
-        "lastChecked": "2026-12-05",
+        "lastChecked": "2026-12-26",
         "counties": []
       }
     ]
@@ -1991,7 +1994,7 @@
     {
       "id": "qa-litigation-overview",
       "question": "What major court cases could change carry or gun laws in these states?",
-      "answer": "Key tracked cases (as of Dec 14, 2026). Decided: Wolford v. Lopez (June 25, 2026), which struck Hawaii's private-property default rule. CA's rule is already blocked by a court order in May/Carralero, and Wolford makes it very likely to be struck. Also decided: Arnold v. Kotek (OR Measure 114; Oregon Supreme Court, Dec 3, 2026; affirmed in part, reversed in part). Pending at the Supreme Court: Duncan v. Bonta (CA magazine ban) and Gator's Custom Guns v. Washington (WA magazine sales ban). Argued Dec 2, 2026, decision pending: Khaya v. Cook County (formerly Viramontes) and Grant (assault-weapon bans). Pending before the 9th Circuit en banc: Rhode v. Bonta (CA ammo checks). Decided Dec 8, 2026: Baird v. Bonta (9th Cir. en banc upheld CA's open-carry limits). Also pending: May/Carralero (CA SB 2 places; district court) and Hartford v. Brown (WA assault weapons; stayed). See the Litigation tab. Newly filed (no rulings yet): United States v. City of San Jose (N.D. Cal., filed Sept 16, 2026; DOJ challenge to SJPD's $1,591 CCW fee) and Ladd v. Hunter (D. Or., filed Sept 11, 2026; challenges Oregon's refusal to license or recognize most non-residents, and Salem's loaded-carry ban).",
+      "answer": "Key tracked cases (as of Dec 26, 2026). Decided: Wolford v. Lopez (June 25, 2026), which struck Hawaii's private-property default rule. CA's rule is already blocked by a court order in May/Carralero, and Wolford makes it very likely to be struck. Also decided: Arnold v. Kotek (OR Measure 114; Oregon Supreme Court, Dec 3, 2026; affirmed in part, reversed in part) and Baird v. Bonta (9th Cir. en banc, Dec 8, 2026; upheld CA's open-carry limits). Pending at the Supreme Court: Duncan v. Bonta (CA magazine ban), Gator's Custom Guns v. Washington (WA magazine sales ban), and Yukutake v. Dvonch (No. 26-769, cert petition filed Dec 15, 2026 challenging Hawaii's licensing regime). Argued Dec 2, 2026, decision pending: Khaya v. Cook County (formerly Viramontes) and Grant (assault-weapon bans). Pending before the 9th Circuit en banc: Rhode v. Bonta (CA ammo checks). Also pending in district court: May/Carralero (CA SB 2 places), Hartford v. Brown (WA assault weapons; stayed), United States v. City of San Jose (N.D. Cal.; DOJ challenge to SJPD's $1,591 CCW fee; Dec 21 Case Management Order sets discovery through July 2027), and Ladd v. Hunter (D. Or.; non-resident OR CHL / Salem carry challenge; oral argument on partial summary judgment set for Feb 16, 2027). See the Litigation tab.",
       "stateIds": [
         "ca",
         "or",
@@ -2139,6 +2142,10 @@
   ],
   "updates": [
     {
+      "date": "2026-12-26",
+      "text": "Full 14-day primary-source re-verify across CA, OR, NV, WA and AZ (all states, reciprocity, litigation, county notes and Q&A). Verified updates: (1) United States v. City of San Jose (N.D. Cal. 5:26-cv-10508): after the Dec 17 CMC, Judge Pitts entered a Dec 21 Case Management Order (ECF 27) setting fact discovery cutoff July 30, 2027 and summary-judgment cross-motions Sept 10 or Nov 8, 2027; SJPD's $1,591 fee remains in effect unless enjoined. (2) Yukutake v. Lopez (9th Cir. No. 21-16756): cert petition filed Dec 15, 2026 at SCOTUS as Yukutake v. Dvonch, No. 26-769 (response due Jan 19, 2027) — https://www.supremecourt.gov/docket/docketfiles/html/public/26-769.html. (3) Ladd v. Hunter (D. Or. 6:26-cv-01883): Dec 18 scheduling order (ECF 26) sets oral argument on plaintiffs' partial summary judgment motion against Sheriff Hunter for Feb 16, 2027. (4) CA AB 1948 (3-year CCW term effective Jan 1, 2027): LASD (lasd.org/ccw/) and San Diego County Sheriff (sdsheriff.gov) both posted AB 1948 notices; CA DOJ has published no new DLE bulletin as of Dec 26 (SDSD notes DOJ guidance is still pending). Also re-verified unchanged: CA/OR/NV/WA/AZ statutes and fees, NV DPS 2026 recognition list (still July 1, 2026; no 2027 list yet), WA AG reciprocity list (still July 10, 2026), Rhode v. Bonta en banc still pending, Baird v. Bonta no post-Dec-8 RECAP filings, Arnold v. Kotek no new OR Supreme Court order through Dec 17, and SCOTUS dockets 25-153, 25-198, 25-238, 25-566 and 24-1046 unchanged."
+    },
+    {
       "date": "2026-12-14",
       "text": "Weekly legal watch: (1) Baird v. Bonta (9th Cir. en banc, No. 24-565) was decided Dec 8, 2026. The en banc court (per curiam, 9–2) affirmed summary judgment for California. It upheld the ban on openly carrying handguns in counties of 200,000 or more and rejected the facial challenge to open-carry licensing in smaller counties. Updated the Litigation card, the California open-carry note, and two Q&A answers. Opinion: https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf. (2) Orange County: OCSD now posts the standard renewal fee as $93 Live Scan (effective Sept 1, 2026) + $111 local = $204, plus the Live Scan provider's own fee. Removed the 'not confirmed' note. Source: https://www.ocsheriff.gov/commands-divisions/professional-services-command/professional-standards/ccw-licensing/fee-schedule. Rhode v. Bonta is still pending en banc. This was a weekly watch, not a full re-verify."
     },
@@ -2177,6 +2184,10 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-26",
+      "text": "Full 14-day primary-source re-verify across CA, OR, NV, WA and AZ (all states, reciprocity, litigation, county notes and Q&A). Verified updates: (1) United States v. City of San Jose (N.D. Cal. 5:26-cv-10508): after the Dec 17 CMC, Judge Pitts entered a Dec 21 Case Management Order (ECF 27) setting fact discovery cutoff July 30, 2027 and summary-judgment cross-motions Sept 10 or Nov 8, 2027; SJPD's $1,591 fee remains in effect unless enjoined. (2) Yukutake v. Lopez (9th Cir. No. 21-16756): cert petition filed Dec 15, 2026 at SCOTUS as Yukutake v. Dvonch, No. 26-769 (response due Jan 19, 2027) — https://www.supremecourt.gov/docket/docketfiles/html/public/26-769.html. (3) Ladd v. Hunter (D. Or. 6:26-cv-01883): Dec 18 scheduling order (ECF 26) sets oral argument on plaintiffs' partial summary judgment motion against Sheriff Hunter for Feb 16, 2027. (4) CA AB 1948 (3-year CCW term effective Jan 1, 2027): LASD (lasd.org/ccw/) and San Diego County Sheriff (sdsheriff.gov) both posted AB 1948 notices; CA DOJ has published no new DLE bulletin as of Dec 26 (SDSD notes DOJ guidance is still pending). Also re-verified unchanged: CA/OR/NV/WA/AZ statutes and fees, NV DPS 2026 recognition list (still July 1, 2026; no 2027 list yet), WA AG reciprocity list (still July 10, 2026), Rhode v. Bonta en banc still pending, Baird v. Bonta no post-Dec-8 RECAP filings, Arnold v. Kotek no new OR Supreme Court order through Dec 17, and SCOTUS dockets 25-153, 25-198, 25-238, 25-566 and 24-1046 unchanged."
+    },
+    {
       "date": "2026-12-14",
       "text": "Weekly legal watch: (1) Baird v. Bonta (9th Cir. en banc, No. 24-565) was decided Dec 8, 2026. The en banc court (per curiam, 9–2) affirmed summary judgment for California. It upheld the ban on openly carrying handguns in counties of 200,000 or more and rejected the facial challenge to open-carry licensing in smaller counties. Updated the Litigation card, the California open-carry note, and two Q&A answers. Opinion: https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf. (2) Orange County: OCSD now posts the standard renewal fee as $93 Live Scan (effective Sept 1, 2026) + $111 local = $204, plus the Live Scan provider's own fee. Removed the 'not confirmed' note. Source: https://www.ocsheriff.gov/commands-divisions/professional-services-command/professional-standards/ccw-licensing/fee-schedule. Rhode v. Bonta is still pending en banc. This was a weekly watch, not a full re-verify."
     },
@@ -2212,5 +2223,19 @@
       "date": "2026-01-01",
       "text": "California AB 1078 non-resident CCW application path effective."
     }
-  ]
+  ],
+  "sourceTitles": {
+    "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf": "Baird v. Bonta, 9th Cir. en banc opinion (Dec 8, 2026)",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26150": "California Penal Code § 26150",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=32310": "California Penal Code § 32310",
+    "https://www.azleg.gov/arsDetail/?title=13": "Arizona Revised Statutes, Title 13",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26185": "California Penal Code § 26185",
+    "https://www.sacsheriff.com/pages/ccw_gun_permit.php": "Sacramento County Sheriff — CCW",
+    "https://www.ocsheriff.gov/commands-divisions/professional-services-command/professional-standards/ccw-licensing/fee-schedule": "Orange County Sheriff — CCW Fee Schedule",
+    "https://riversideca.permitium.com/ccw/start": "Riverside County Sheriff — CCW Portal",
+    "https://sbcsd.permitium.com/ccw/start": "San Bernardino County Sheriff — CCW Portal",
+    "https://scso.permitium.com/ccw/start": "Santa Clara County Sheriff — CCW Portal",
+    "https://alamedaca.permitium.com/ccw/start": "Alameda County Sheriff — CCW Portal",
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-769.html": "Yukutake v. Dvonch, SCOTUS docket No. 26-769"
+  }
 }

@@ -22,6 +22,21 @@ const pwPath =
 const chromePath = process.env.CHROME_PATH || "/usr/bin/google-chrome";
 const PORT = Number(process.env.PORT || 8860);
 
+const expectedSourceTitles = {
+  "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf": "Baird v. Bonta, 9th Cir. en banc opinion (Dec 8, 2026)",
+  "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26150": "California Penal Code § 26150",
+  "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=32310": "California Penal Code § 32310",
+  "https://www.azleg.gov/arsDetail/?title=13": "Arizona Revised Statutes, Title 13",
+  "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26185": "California Penal Code § 26185",
+  "https://www.sacsheriff.com/pages/ccw_gun_permit.php": "Sacramento County Sheriff — CCW",
+  "https://www.ocsheriff.gov/commands-divisions/professional-services-command/professional-standards/ccw-licensing/fee-schedule": "Orange County Sheriff — CCW Fee Schedule",
+  "https://riversideca.permitium.com/ccw/start": "Riverside County Sheriff — CCW Portal",
+  "https://sbcsd.permitium.com/ccw/start": "San Bernardino County Sheriff — CCW Portal",
+  "https://scso.permitium.com/ccw/start": "Santa Clara County Sheriff — CCW Portal",
+  "https://alamedaca.permitium.com/ccw/start": "Alameda County Sheriff — CCW Portal",
+  "https://www.supremecourt.gov/docket/docketfiles/html/public/26-769.html": "Yukutake v. Dvonch, SCOTUS docket No. 26-769",
+};
+
 let fails = 0;
 const ok = (cond, msg) => {
   console.log((cond ? "PASS " : "FAIL ") + msg);
@@ -34,8 +49,20 @@ function sourceChecks() {
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
   const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 
-  ok(sw.includes('const CACHE = "carry-tracker-v24"'), "sw.js cache is carry-tracker-v24");
-  ok(!sw.includes("carry-tracker-v23"), "sw.js no longer references v23");
+  ok(sw.includes('const CACHE = "carry-tracker-v25"'), "sw.js cache is carry-tracker-v25");
+  ok(!sw.includes("carry-tracker-v24"), "sw.js no longer references v24");
+
+  // Source titles live in data/laws.json sourceTitles, not hard-coded in app.js
+  const laws = JSON.parse(fs.readFileSync(path.join(root, "data", "laws.json"), "utf8"));
+  const st = laws.sourceTitles;
+  ok(st && typeof st === "object" && !Array.isArray(st), "data/laws.json has a top-level sourceTitles object");
+  for (const [u, t] of Object.entries(expectedSourceTitles)) {
+    ok(st && st[u] === t, "sourceTitles[" + u + "] is \"" + t + "\" (got " + JSON.stringify(st && st[u]) + ")");
+  }
+  ok(st && Object.keys(st).length === Object.keys(expectedSourceTitles).length, "sourceTitles has exactly the " + Object.keys(expectedSourceTitles).length + " expected URLs (got " + (st ? Object.keys(st).length : "none") + ")");
+  ok(!app.includes("sourceTitleOverrides"), "app.js no longer hardcodes sourceTitleOverrides");
+  ok(!app.includes("cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf"), "app.js no longer hardcodes the Baird opinion PDF URL");
+  ok(/const sourceTitles = data\.sourceTitles \|\| \{\};/.test(app), "resolveSourceLinks reads data.sourceTitles || {}");
 
   ok(
     /if \(fromUser\) \{\s*jumpToViewTop\(\);\s*revealTab\(activeTab\);\s*\}/.test(app),
@@ -344,6 +371,38 @@ async function runBrowser() {
       }
       const raw = links ? links.filter((l) => /^cdn\.ca9\.uscourts\.gov/.test(l.text)) : [];
       ok(raw.length === 0, width + " " + slug + " has no raw-URL source title");
+    }
+    await page.close();
+  }
+
+  // Rendered Q&A source links resolve their titles from data/laws.json sourceTitles
+  const titleChecks = [
+    ["What is the minimum age for a carry permit in CA / OR / NV / WA / AZ?", "qa-min-age"],
+    ["Does this tracker cover magazine, roster, or assault-weapon laws?", "qa-ca-possession-scope"],
+    ["Did California CCW renewal rules change in September 2026?", "qa-ca-renewal-sept2026"],
+    ["Do California CCW fees and wait times differ by county?", "qa-county-ca"],
+    ["What major court cases could change carry or gun laws in these states?", "qa-litigation-overview"],
+    ["What's the status of California's ammo background checks (Rhode) and open-carry case (Baird)?", "qa-rhode-baird"],
+  ];
+  for (const width of [390, 320]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: 2 });
+    for (const [q, slug] of titleChecks) {
+      await page.goto(origin + "/?n=" + Date.now() + "#ask", { waitUntil: "networkidle" });
+      await waitReady(page);
+      await page.fill("#ask-input", q);
+      await page.locator(".ask-submit").click();
+      await page.waitForSelector("#ask-results .result-card");
+      const links = await page.$$eval("#ask-results .result-card", (cards, q) => {
+        const card = cards.find((c) => c.querySelector(".result-title").textContent.trim() === q);
+        return card ? [...card.querySelectorAll(".result-sources a")].map((a) => ({ text: a.textContent.trim(), href: a.getAttribute("href") })) : null;
+      }, q);
+      const titled = (links || []).filter((l) => Object.prototype.hasOwnProperty.call(expectedSourceTitles, l.href));
+      ok(titled.length > 0, width + " " + slug + " lists at least one sourceTitles URL (" + titled.length + ")");
+      for (const l of titled) {
+        ok(l.text === expectedSourceTitles[l.href], width + " " + slug + " renders " + l.href + " as \"" + expectedSourceTitles[l.href] + "\" (got \"" + l.text + "\")");
+      }
+      const rawish = (links || []).filter((l) => /^(leginfo\.legislature\.ca\.gov|www\.azleg\.gov|www\.sacsheriff\.com|www\.ocsheriff\.gov|[a-z]+\.permitium\.com|riversideca\.permitium\.com|cdn\.ca9\.uscourts\.gov)/.test(l.text));
+      ok(rawish.length === 0, width + " " + slug + " shows no raw-URL titles for migrated sources (" + (rawish.map((l) => l.text).join(", ") || "none") + ")");
     }
     await page.close();
   }

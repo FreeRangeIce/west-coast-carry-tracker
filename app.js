@@ -132,13 +132,10 @@
     litigationCases().forEach((c) => {
       if (c.sourceUrl && !byUrl[c.sourceUrl]) byUrl[c.sourceUrl] = c.name + " — " + (c.court || "docket");
     });
-    // Display titles for source links that are not a case's primary sourceUrl.
-    const sourceTitleOverrides = {
-      "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf":
-        "Baird v. Bonta, 9th Cir. en banc opinion (Dec 8, 2026)",
-    };
-    Object.keys(sourceTitleOverrides).forEach((u) => {
-      byUrl[u] = sourceTitleOverrides[u];
+    // Display titles for source links that are not a case's primary sourceUrl (data/laws.json sourceTitles).
+    const sourceTitles = data.sourceTitles || {};
+    Object.keys(sourceTitles).forEach((u) => {
+      byUrl[u] = sourceTitles[u];
     });
     return urls.map((url) => ({
       url: url,
