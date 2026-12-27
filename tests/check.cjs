@@ -407,6 +407,44 @@ async function runBrowser() {
     await page.close();
   }
 
+  // Ask phone-width overflow: long raw URLs in update snippets must wrap (no horizontal scroll)
+  for (const width of [390, 320]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: 2 });
+    for (const q of ["Baird", "Dvonch", "26-769"]) {
+      await page.goto(origin + "/?n=" + Date.now() + "#ask", { waitUntil: "networkidle" });
+      await waitReady(page);
+      await page.fill("#ask-input", q);
+      await page.locator(".ask-submit").click();
+      await page.waitForSelector("#ask-results .result-card");
+      const m = await page.evaluate(() => {
+        const iw = window.innerWidth;
+        const cards = [...document.querySelectorAll("#ask-results .result-card")];
+        const snippets = [...document.querySelectorAll("#ask-results .result-snippet")];
+        const past = (els) => els.filter((el) => {
+          const r = el.getBoundingClientRect();
+          return r.right > iw + 0.5 || r.left < -0.5;
+        }).length;
+        const wide = (els) => els.filter((el) => el.scrollWidth > el.clientWidth + 1).length;
+        return {
+          iw,
+          sw: document.documentElement.scrollWidth,
+          cards: cards.length,
+          snippets: snippets.length,
+          cardsPast: past(cards),
+          snippetsPast: past(snippets),
+          cardsWide: wide(cards),
+          snippetsWide: wide(snippets),
+        };
+      });
+      const label = width + " Ask \"" + q + "\"";
+      ok(m.cards > 0, label + " renders results (" + m.cards + " cards)");
+      ok(m.sw <= m.iw, label + " no horizontal page overflow (scrollWidth " + m.sw + " <= innerWidth " + m.iw + ")");
+      ok(m.cardsPast === 0 && m.cardsWide === 0, label + " no result card overflows the viewport (" + m.cardsPast + " past edge, " + m.cardsWide + " wider than box)");
+      ok(m.snippets > 0 && m.snippetsPast === 0 && m.snippetsWide === 0, label + " no .result-snippet overflows the viewport (" + m.snippets + " snippets, " + m.snippetsPast + " past edge, " + m.snippetsWide + " wider than box)");
+    }
+    await page.close();
+  }
+
   await browser.close();
 }
 
